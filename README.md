@@ -1,2 +1,5 @@
-# codeaibc-zareen0-bed-products
-bed products by Zareen
+# bed products
+
+Built by **Zareen** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/zareen0/bed-products/
